@@ -1,0 +1,46 @@
+# ========== Python ==========
+__pycache__/           # Python 编译缓存目录
+*.py[cod]              # .pyc / .pyo / .pyd 编译文件
+*$py.class             # Windows 下的 Python 编译文件
+*.so                   # 编译后的动态链接库
+*.egg-info/            # 打包元数据
+*.egg                  # 打包文件
+dist/                  # 发布目录
+build/                 # 构建目录
+eggs/                  # 依赖 egg
+*.whl                  # wheel 包
+
+# ========== 虚拟环境 ==========
+venv/
+.venv/
+env/
+carla37/               # CARLA 专用 Conda 环境
+
+# ========== IDE 编辑器 ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========== 操作系统 ==========
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ========== CARLA 仿真器 ==========
+# CARLA 体积太大，不能放进 git
+CARLA_0.9.15/
+
+# ========== 模型权重 ==========
+# 模型文件太大，交源代码不需要，训练后自动生成
+models/*.pth
+models/*.pt
+models/*.onnx
+
+# ========== 训练输出与日志 ==========
+# 已决定上传，不排除
+# results/
+
+# ========== 测试缓存 ==========
+.pytest_cache/
+项目仓库.txt
